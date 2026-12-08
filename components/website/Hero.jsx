@@ -393,7 +393,8 @@ const Hero = () => {
                     ))}
                   </div>
                 </div>
-                <Link href="/contact" onClick={() => setShowShilohModal(false)} className="mt-5 w-full rounded-xl bg-red-700 px-5 py-3 text-center font-bold text-white transition-colors hover:bg-red-800">Join Us</Link>
+                <a href="https://shiloh2026.org/#/en/watch" target="_blank" rel="noopener noreferrer" className="mt-5 w-full rounded-xl bg-red-700 px-5 py-3 text-center font-bold text-white transition-colors hover:bg-red-800">Watch Shiloh Live from Canaanland</a>
+                <Link href="/contact" onClick={() => setShowShilohModal(false)} className="mt-3 w-full rounded-xl bg-red-700 px-5 py-3 text-center font-bold text-white transition-colors hover:bg-red-800">Join Us</Link>
                 <button type="button" onClick={() => setShowShilohModal(false)} className="mt-2 w-full rounded-xl py-2.5 text-sm font-semibold text-gray-500 transition-colors hover:bg-black/5 hover:text-gray-800">Continue to website</button>
               </div>
             </div>

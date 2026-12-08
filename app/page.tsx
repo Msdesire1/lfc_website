@@ -11,7 +11,7 @@ import Class from "@/components/website/Class";
 import ServiceMarquee from "@/components/website/ServiceMarquee";
 import Download from "@/components/website/Download";
 import Yoruba from "@/components/website/Yoruba";
-
+import Whatapp from "@/components/website/Whatapp";
 
 export default function Home() {
   return (
@@ -19,6 +19,7 @@ export default function Home() {
       <Hero />
       <OurMission />
      <ServiceMarquee />
+      <Whatapp />
       <ServiceTime />
       <Pillars />
       <Books />
